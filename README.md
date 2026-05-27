@@ -44,7 +44,7 @@ dataset/
 
 ### Details:
 - **sample_images/** → Example RGB images from the dataset  
-- **sample_annotations/** → Corresponding annotation files (CVAT or converted formats)  
+- **sample_annotations/** → Corresponding annotation files (CVAT formats)  
 - **labels/** → YOLO-format labels for object detection  
 - **sample_video/** → One real video sequence showing the harvester-head operation from which sample images were extracted  
 
