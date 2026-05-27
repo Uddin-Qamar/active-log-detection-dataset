@@ -92,7 +92,7 @@ The provided sample video illustrates:
 
 A demonstration video showing real-time active-log detection for all three evaluated models (YOLOv5s, YOLOv8s, and RT-DETR-L) is available below:
 
-👉 [https://your-video-link](https://studentuef-my.sharepoint.com/:v:/g/personal/qamarudd_uef_fi/IQDDoRLVVhtmQZ6LXoFJJjQEAVLoKVraT9dQ9tWLmsH743o?e=mgWodz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+👉 [Link](https://studentuef-my.sharepoint.com/:v:/g/personal/qamarudd_uef_fi/IQDDoRLVVhtmQZ6LXoFJJjQEAVLoKVraT9dQ9tWLmsH743o?e=mgWodz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 The video presents side-by-side comparisons under real harvesting conditions, illustrating detection performance, temporal stability, and behavior in challenging scenarios such as occlusion, clutter, and motion.
 
