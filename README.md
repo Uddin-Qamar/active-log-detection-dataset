@@ -2,7 +2,7 @@
 
 This repository provides a dataset for the paper:
 
-**"Deep Learning-Based Real-Time Active-Log Detection for Forest Harvesting"**
+**"Real-Time Active-Log Detection for Forest Harvesting Using Deep Learning"**
 
 ---
 
