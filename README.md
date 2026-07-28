@@ -1,6 +1,6 @@
 # Active Log Detection Dataset
 
-This repository provides a dataset for the paper:
+This repository provides information about the dataset used in this paper:
 
 **"Real-Time Active-Log Detection for Forest Harvesting Using Deep Learning"**
 
@@ -47,7 +47,7 @@ dataset/
 - **sample_images/** → Example RGB images from the dataset  
 - **sample_annotations/** → Corresponding annotation files (CVAT formats)  
 - **labels/** → YOLO-format labels for object detection  
-- **sample_video/** → One real video sequence showing the harvester-head operation from which sample images were extracted  
+- **sample_video/** → Two real video sequences showing the harvester-head operation from which sample images were extracted  
 
 Each split (train/val/test) follows the same structure used in the paper.
 
@@ -91,7 +91,7 @@ The provided sample video illustrates:
 
 ## 📽️ Demo Video
 
-A demonstration video showing real-time active-log detection for all three evaluated models (YOLOv5s, YOLOv8s, and RT-DETR-L) is available below:
+A demonstration video showing real-time active-log detection for all three evaluated models (YOLOv5su, YOLOv8s, and RT-DETR-L) is available below:
 
 👉 [Link](https://www.youtube.com/watch?v=3YV24R9Y_lU)
 
