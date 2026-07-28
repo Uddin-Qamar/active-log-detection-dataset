@@ -8,10 +8,10 @@ This repository provides a dataset for the paper:
 
 ## 📌 Description
 
-This dataset is designed for the task of **active-log detection** during mechanized forest harvesting operations. The data was collected from real harvester-head environments under challenging conditions, including clutter, occlusions, machine motion, and varying illumination.
+This dataset is designed for the task of **active-log detection** during mechanized forest harvesting operations. The data was collected from real harvester-head environments under challenging conditions, including clutter, occlusions, machine motion, and varying illumination. The dataset was collected during summer and winter (snow-covered) conditions.
 
-- Total images: 2200
-- Videos: 29 (not fully released)
+- Total annotated images: 2,689 (1,159 summer, 1,530 winter)
+- Videos: 50 (30 summer, 20 winter)
 - Task: Single-class object detection (active log)
 - Annotation format: YOLO (text-based bounding boxes)
 - Annotation tool: CVAT (Computer Vision Annotation Tool)
@@ -39,6 +39,7 @@ dataset/
 │   └── test/
 │
 └── sample_video/
+    └── V4.MP4
     └── V26.MP4
 
 
